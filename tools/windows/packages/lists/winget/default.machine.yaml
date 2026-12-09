@@ -1,0 +1,6 @@
+$schema: .schema.json
+scope: machine
+packages:
+  - id: LibreWolf.LibreWolf
+  - id: TheDocumentFoundation.LibreOffice
+  - id: dorssel.usbipd-win

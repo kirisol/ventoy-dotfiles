@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Winget packages configuration",
+  "type": "object",
+  "properties": {
+    "$schema": true,
+    "scope": {
+      "type": "string",
+      "enum": ["user", "machine", "none"],
+      "default": "none"
+    },
+    "packages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "override": {
+            "type": "string"
+          }
+        },
+        "required": ["id"],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": ["packages"],
+  "additionalProperties": false
+}

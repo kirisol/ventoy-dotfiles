@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Scoop apps list",
+  "type": "object",
+  "properties": {
+    "$schema": true,
+    "level": {
+      "type": "string",
+      "enum": ["global", "local"],
+      "default": "local"
+    },
+    "bucket": {
+      "type": "string",
+      "default": "main"
+    },
+    "apps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    }
+  },
+  "required": ["apps"],
+  "additionalProperties": false
+}

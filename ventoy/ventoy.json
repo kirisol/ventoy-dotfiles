@@ -1,0 +1,20 @@
+{
+  "control": [
+    { "VTOY_DEFAULT_MENU_MODE": "0" },
+    { "VTOY_FILT_DOT_UNDERSCORE_FILE": "1" },
+    { "VTOY_DEFAULT_SEARCH_ROOT": "/_ISO" }
+  ],
+  "theme": {
+    "file": "/ventoy/theme/theme.txt",
+    "ventoy_color": "#8caaee",
+    "fonts": ["/ventoy/theme/font.pf2"]
+  },
+  "auto_install": [
+    {
+      "parent": "/_ISO/windows",
+      "template": ["/ventoy/scripts/windows/autounattend.xml"]
+    }
+  ],
+  "menu_class": [],
+  "menu_alias": []
+}

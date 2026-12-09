@@ -1,0 +1,15 @@
+## Local files
+
+files/*
+
+# ISO images
+_ISO/*.iso
+
+# ISO manager lock file
+_ISO/iso-lock.toml
+
+# Ventoy config backup by Plugson
+ventoy/ventoy_backup.json
+
+# Windows autounattend script
+ventoy/scripts/windows/autounattend.xml
